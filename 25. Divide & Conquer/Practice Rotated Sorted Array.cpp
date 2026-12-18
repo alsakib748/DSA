@@ -1,5 +1,4 @@
 #include <iostream>
-
 using namespace std;
 
 int search(int arr[], int si, int ei, int tar)
